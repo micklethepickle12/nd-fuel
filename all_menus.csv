@@ -4097,15 +4097,15 @@ date,hall,meal,station,food,serving_size,calories,protein_g,carbs_g,fat_g,fiber_
 2026-12-17,north,dinner,Coffee & Tea,ecoStick Blue Sugar Substitute,1 stick,0.0,0.0,0.0,0.0,0.0,0.0,"Vegan, Vegetarian"
 2026-12-17,north,dinner,Coffee & Tea,ecoStick Pink Sugar Substitute,1 stick,0.0,0.0,1.0,0.0,0.0,0.0,"Vegan, Vegetarian"
 2026-12-17,north,dinner,Coffee & Tea,ecoStick Yellow Sugar Substitute,1 stick,0.0,0.0,1.0,0.0,0.0,0.0,"Vegan, Vegetarian"
-2026-12-17,north,dinner,Comfort Kitchen,Butter Bean Succotash,4 z,93.0,4.0,18.0,0.3,4.0,316.0,"Dairy, High Performance"
-2026-12-17,north,dinner,Comfort Kitchen,Dirty Rice,4 z,397.0,11.0,70.0,6.0,1.0,420.0,
 2026-12-17,north,dinner,Comfort Kitchen,Fried Catfish,1 fillet,279.0,12.0,13.0,20.0,1.0,827.0,"Fish, Wheat"
 2026-12-17,north,dinner,Comfort Kitchen,Hushpuppies,3 oz,297.0,3.0,29.0,19.0,2.0,589.0,"Dairy, Egg, Soy, Wheat, Vegetarian"
+2026-12-17,north,dinner,Comfort Kitchen,Mashed Potatoes,4 z,94.0,2.0,17.0,1.4,2.0,145.0,"Dairy, Vegetarian"
 2026-12-17,north,dinner,Comfort Kitchen,Remoulade Sauce,1 fl oz,84.0,0.0,5.0,7.0,0.0,288.0,"Egg, Vegetarian"
 2026-12-17,north,dinner,Crust & Co,Cheese Pizza,1 pizza,2473.0,116.0,274.0,112.0,25.0,6690.0,"Dairy, Wheat, Vegetarian"
 2026-12-17,north,dinner,Crust & Co,Elote Pizza,1 pizza,3996.0,126.0,322.0,267.0,28.0,8642.0,"Dairy, Egg, Wheat, Vegetarian"
 2026-12-17,north,dinner,Crust & Co,Pepperoni Pizza,1 pizza,3682.0,161.0,274.0,225.0,25.0,11226.0,"Dairy, Wheat"
 2026-12-17,north,dinner,Deli,Avocado,1 oz,47.0,0.0,2.0,4.4,2.0,3.0,"High Performance, Vegan, Vegetarian"
+2026-12-17,north,dinner,Deli,Bacon,1 Tbsp,61.0,5.0,0.0,4.6,0.0,324.0,Pork
 2026-12-17,north,dinner,Deli,Garlic Roasted Hummus,1 z,83.0,2.0,4.0,6.0,1.0,185.0,"Sesame, High Performance, Vegan, Vegetarian"
 2026-12-17,north,dinner,Deli,Genoa Salami Slices,2 z,223.0,10.0,2.0,20.0,0.0,850.0,Pork
 2026-12-17,north,dinner,Deli,Green Leaf Lettuce,1 leaf,3.0,1.0,1.0,0.0,1.0,6.0,"High Performance, Vegan, Vegetarian"
@@ -5310,6 +5310,7 @@ date,hall,meal,station,food,serving_size,calories,protein_g,carbs_g,fat_g,fiber_
 2026-12-18,north,dinner,Crust & Co,Sausage Pizza,1 pizza,3418.0,160.0,289.0,197.0,30.0,10619.0,"Dairy, Soy, Wheat, Pork"
 2026-12-18,north,dinner,Crust & Co,White Clam Pizza,1 pizza,3829.0,185.0,271.0,228.0,22.0,6936.0,"Dairy, Shellfish, Wheat"
 2026-12-18,north,dinner,Deli,Avocado,1 oz,47.0,0.0,2.0,4.4,2.0,3.0,"High Performance, Vegan, Vegetarian"
+2026-12-18,north,dinner,Deli,Bacon,1 Tbsp,61.0,5.0,0.0,4.6,0.0,324.0,Pork
 2026-12-18,north,dinner,Deli,Garlic Roasted Hummus,1 z,83.0,2.0,4.0,6.0,1.0,185.0,"Sesame, High Performance, Vegan, Vegetarian"
 2026-12-18,north,dinner,Deli,Genoa Salami Slices,2 z,223.0,10.0,2.0,20.0,0.0,850.0,Pork
 2026-12-18,north,dinner,Deli,Green Leaf Lettuce,1 leaf,3.0,1.0,1.0,0.0,1.0,6.0,"High Performance, Vegan, Vegetarian"
